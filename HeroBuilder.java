@@ -23,7 +23,6 @@ public class HeroBuilder {
     }
 
     public Hero build() {
-        //TODO:
-        return null;
+        return new Hero(name, heroClass, level, weapon);
     }
 }

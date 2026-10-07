@@ -6,10 +6,10 @@ public class Main {
         Weapon weapon = WeaponFactory.createWeapon("bow");
 
         Hero hero = new HeroBuilder()
-                .setName("Aria");
-                .setHeroClass("Ranger");
-                .setLevel(5);
-                .setWeapon(weapon);
+                .setName("Aria")
+                .setHeroClass("Ranger")
+                .setLevel(5)
+                .setWeapon(weapon)
                 .build();
 
         hero.showInfo();

@@ -7,11 +7,19 @@ public class Hero implements HeroComponent {
     private int level;
     private Weapon weapon;
 
-    //TODO: appropriate constructor
+    public Hero(String name, String heroClass, int level, Weapon weapon) {
+        this.name = name;
+        this.heroClass = heroClass;
+        this.level = level;
+        this.weapon = weapon;
+    }
 
     @Override
     public void showInfo() {
-        // TODO:
+        System.out.println("Name: " + name
+            + ", Class: " + heroClass
+            + ", Level: " + level
+            + ", Weapon: " + weapon);
     }
 
     @Override

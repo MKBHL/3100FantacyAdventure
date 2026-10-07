@@ -2,7 +2,7 @@ package FantasyAdventure;
 
 public abstract class HeroDecorator implements HeroComponent {
     
-    protected HeroComponent;
+    protected HeroComponent hero;
 
     public HeroDecorator(HeroComponent hero) {
         this.hero = hero;
