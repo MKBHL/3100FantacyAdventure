@@ -1,5 +1,12 @@
 package FantasyAdventure;
 
+/**
+ * Builds a hero with specified attributes using the Builder pattern.
+ *
+ * @author Srinitya Doppalapudi
+ * @version 1.0
+ */
+
 public class HeroBuilder {
     
     private String name;
@@ -9,6 +16,11 @@ public class HeroBuilder {
 
     public HeroBuilder setName(String name) {
         this.name = name;
+        return this;
+    }
+
+    public HeroBuilder setHeroClass(String heroClass) {
+        this.heroClass = heroClass;
         return this;
     }
 

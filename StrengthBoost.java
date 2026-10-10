@@ -1,16 +1,22 @@
 package FantasyAdventure;
 
+/**
+ * Adds a strength boost to a hero's attack using the Decorator pattern.
+ *
+ * @author Srinitya Doppalapudi
+ * @version 1.0
+ */
+
 public class StrengthBoost extends HeroDecorator {
 
     public StrengthBoost(HeroComponent hero) {
-        // TODO:
+        super(hero);
     }
 
     @Override
     public void attack() {
-        // TODO:
-        // Execute the existing attake first,
-        // then add the strength behavior
+        super.attack();
+        System.out.println("Strength Boost activated!");
     }
 }
 

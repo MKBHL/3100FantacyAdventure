@@ -1,5 +1,12 @@
 package FantasyAdventure;
 
+/**
+ * Runs the fantasy adventure and demonstrates all five design patterns.
+ *
+ * @author Srinitya Doppalapudi
+ * @version 1.0
+ */
+
 public class Main {
 
     public static void main(String[] args) {
@@ -22,11 +29,14 @@ public class Main {
         BattleController battle = new BattleController();
         battle.setStrategy(new AggressiveStrategy());
         battle.fight();
+        battle.setStrategy(new DefensiveStrategy());
+        battle.fight();
 
         WeatherSystem weather = new WeatherSystem();
         WeatherObserver observer = new WeatherObserver("Aria");
         weather.addObserver(observer);
         weather.setWeather("Stormy");
+        weather.setWeather("Sunny");
 
 
     }
