@@ -3,6 +3,13 @@ package FantasyAdventure;
 import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;
 
+/**
+ * Receives and displays weather change notifications.
+ *
+ * @author Srinitya Doppalapudi
+ * @version 1.0
+ */
+
 public class WeatherObserver implements PropertyChangeListener {
 
     private String heroName;
@@ -13,8 +20,6 @@ public class WeatherObserver implements PropertyChangeListener {
 
     @Override
     public void propertyChange(PropertyChangeEvent event) {
-        // TODO: 
-        // Print how this hero reacts
-        // to the new weather
+        System.out.println("Weather changed from " + event.getOldValue() + " to " + event.getNewValue());
     }
 }

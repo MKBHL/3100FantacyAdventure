@@ -3,27 +3,33 @@ package FantasyAdventure;
 import java.beans.PropertyChangeListener;
 import java.beans.PropertyChangeSupport;
 
+/**
+ * Manages weather changes and notifies registered observers.
+ *
+ * @author Srinitya Doppalapudi
+ * @version 1.0
+ */
+
 public class WeatherSystem {
     
     private String weather;
     private PropertyChangeSupport support;
 
     public WeatherSystem() {
-        // TODO: 
+         support = new PropertyChangeSupport(this);
     }
 
     public void addObserver(PropertyChangeListener listener) {
-        // TODO:
+        support.addPropertyChangeListener(listener);
     }
 
     public void removeObserver(PropertyChangeListener listener) {
-        // TODO:
+        support.removePropertyChangeListener(listener);
     }
 
     public void setWeather(String weather) {
-        // TODO: 
-        // Store old weather
-        // Change the weather
-        // nofidy observer
+        String oldWeather = this.weather;
+        this.weather = weather;
+        support.firePropertyChange("weather", oldWeather, weather);
     }
 }

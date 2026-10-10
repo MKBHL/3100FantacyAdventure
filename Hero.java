@@ -1,5 +1,12 @@
 package FantasyAdventure;
 
+/**
+ * Represents a hero with a weapon and attack ability.
+ *
+ * @author Srinitya Doppalapudi
+ * @version 1.0
+ */
+
 public class Hero implements HeroComponent {
     
     private String name;
@@ -19,11 +26,11 @@ public class Hero implements HeroComponent {
         System.out.println("Name: " + name
             + ", Class: " + heroClass
             + ", Level: " + level
-            + ", Weapon: " + weapon);
+            + ", Weapon: " + weapon.getClass().getSimpleName());
     }
 
     @Override
     public void attack() {
-        // TODO: USe the Hero's weapon
+         weapon.use();
     }
 } 

@@ -1,5 +1,12 @@
 package FantasyAdventure;
 
+/**
+ * Manages battles using different fighting strategies.
+ *
+ * @author Srinitya Doppalapudi
+ * @version 1.0
+ */
+
 public class BattleController {
     
     private BattleStrategy strategy;
@@ -9,6 +16,6 @@ public class BattleController {
     }
 
     public void fight() {
-        //TODO: 
+        strategy.execute(); 
     }
 }
